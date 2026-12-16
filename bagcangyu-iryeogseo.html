@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="박찬규 — 경력 10년 7개월 백엔드 중심 풀스택 개발자 이력서. 13개 언론사 멀티테넌트 CMS·서비스 API 구축·운영, 대량 발송 구조 재설계, Java 21·Spring Boot 3 현대화와 보안 표준화.">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="박찬규 | 백엔드 개발자">
+<meta property="og:description" content="경력 10년 7개월 백엔드 중심 풀스택 개발자. 13개 언론사 멀티테넌트 CMS·서비스 API 구축·운영, 대량 발송 구조 재설계, Java 21·Spring Boot 3 현대화와 보안 표준화.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="박찬규 | 백엔드 개발자">
+<meta name="twitter:description" content="경력 10년 7개월 백엔드 중심 풀스택 개발자. 13개 언론사 멀티테넌트 CMS·서비스 API 구축·운영, 대량 발송 구조 재설계, Java 21·Spring Boot 3 현대화와 보안 표준화.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f6f8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d131b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316324f'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'%3E%EB%B0%95%3C/text%3E%3C/svg%3E">
+<title>박찬규 | 백엔드 개발자</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#f4f6f8; --surface:#ffffff; --ink:#17212e; --ink-2:#43536a; --ink-3:#71809a;
+    --line:#dde4ec; --navy:#16324f; --accent:#1b5fae; --accent-soft:#e8f0f9;
+    --chip:#eef2f7; --result-bg:#f0f5fb;
+    --shadow:0 1px 2px rgba(22,50,79,.05),0 8px 28px rgba(22,50,79,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d131b; --surface:#151e2a; --ink:#e8eef6; --ink-2:#b3c0d4; --ink-3:#8494ad;
+      --line:#26334a; --navy:#cfe0f2; --accent:#6aa9e8; --accent-soft:#1a2c44;
+      --chip:#1c2939; --result-bg:#17273c;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.25);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;
+    font-size:16px; line-height:1.65; letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased; word-break:keep-all;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:920px; margin:0 auto; padding:0 20px}
+
+  /* 상단 메뉴 */
+  .topbar{
+    position:sticky; top:0; z-index:10;
+    background:color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .wrap{display:flex; align-items:center; gap:4px; min-height:54px; flex-wrap:wrap; padding-top:4px; padding-bottom:4px}
+  .brand{font-weight:800; color:var(--navy); font-size:16px; margin-right:14px; white-space:nowrap}
+  .brand span{font-weight:500; color:var(--ink-3); font-size:13.5px; margin-left:6px}
+  .topbar nav{display:flex; gap:2px; flex-wrap:wrap; margin-left:auto}
+  .topbar nav a{
+    color:var(--ink-2); font-size:14px; font-weight:600;
+    padding:8px 10px; border-radius:8px; min-height:36px; display:inline-flex; align-items:center;
+  }
+  .topbar nav a:hover{background:var(--chip); text-decoration:none; color:var(--ink)}
+  .topbar nav a.mail{color:var(--accent)}
+
+  section{scroll-margin-top:72px}
+  .card{background:var(--surface); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow)}
+
+  /* 소개 */
+  .hero{margin-top:28px; padding:40px 40px 34px; position:relative; overflow:hidden}
+  .hero::before{content:""; position:absolute; left:0; top:0; bottom:0; width:5px; background:var(--navy)}
+  .hero h1{margin:0; font-size:40px; line-height:1.15; letter-spacing:-.03em; color:var(--navy)}
+  .hero .role{margin:8px 0 0; font-size:18px; font-weight:700; color:var(--accent)}
+  .hero .role .years{color:var(--ink-2); font-weight:600}
+  .hero .intro{margin:20px 0 0; font-size:16.5px; color:var(--ink-2); max-width:44em}
+  .hero .intro strong{color:var(--ink)}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+  .meta span,.meta a{
+    background:var(--chip); color:var(--ink-2); font-size:13.5px; font-weight:600;
+    padding:6px 12px; border-radius:999px; display:inline-flex; align-items:center; min-height:32px;
+  }
+  .meta a{color:var(--accent); background:var(--accent-soft)}
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:30px; border-top:1px solid var(--line); padding-top:22px}
+  .stat{padding-right:16px}
+  .stat b{display:block; font-size:24px; letter-spacing:-.02em; color:var(--navy); line-height:1.25}
+  .stat small{color:var(--ink-3); font-size:13px; font-weight:600}
+
+  h2.sec{margin:44px 0 6px; font-size:24px; letter-spacing:-.02em; color:var(--navy)}
+  p.sec-sub{margin:0 0 18px; color:var(--ink-3); font-size:14.5px}
+  h2.sec.no-sub{margin-bottom:18px}
+
+  /* 핵심 역량 */
+  .skills-core{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .core{padding:22px 24px}
+  .core h3{margin:0 0 6px; font-size:16.5px; color:var(--ink)}
+  .core p{margin:0; color:var(--ink-2); font-size:14.5px}
+
+  /* 경력 */
+  .job{padding:26px 30px; margin-bottom:14px}
+  .job-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px}
+  .job-head h3{margin:0; font-size:20px; letter-spacing:-.02em}
+  .job-head .period{margin-left:auto; color:var(--ink-3); font-size:14px; font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums}
+  .job .title{margin:4px 0 0; color:var(--accent); font-weight:700; font-size:14.5px}
+  .job .summary{margin:12px 0 0; color:var(--ink-2); font-size:15px}
+  .job h4{margin:18px 0 6px; font-size:14px; color:var(--navy)}
+  .job ul{margin:0; padding-left:18px; color:var(--ink-2); font-size:14.5px}
+  .job li{margin:3px 0}
+  .job li strong,.job .summary strong{color:var(--ink)}
+  .job.minor{padding:20px 30px}
+  .job.minor .summary{margin-top:8px; font-size:14.5px}
+
+  /* 사례 */
+  .case{padding:30px; margin-bottom:16px}
+  .case .no{font-size:13px; font-weight:800; color:var(--accent); letter-spacing:.04em}
+  .case h3{margin:4px 0 2px; font-size:21px; letter-spacing:-.02em; line-height:1.35}
+  .case .tags{margin:0; color:var(--ink-3); font-size:13.5px; font-weight:600}
+  .case h4{margin:20px 0 6px; font-size:14px; color:var(--navy)}
+  .case p{margin:0 0 8px; color:var(--ink-2); font-size:15px}
+  .case p strong{color:var(--ink)}
+  .case ul{margin:0; padding-left:18px; color:var(--ink-2); font-size:15px}
+  .case li{margin:4px 0}
+  .case li strong{color:var(--ink)}
+  .result{background:var(--result-bg); border-radius:12px; padding:16px 20px; margin-top:20px}
+  .result h4{margin:0 0 4px}
+  .result p{margin:0}
+  .compare{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:14px}
+  .compare .col{border:1px solid var(--line); border-radius:12px; padding:16px 18px}
+  .compare .col.after{background:var(--accent-soft); border-color:transparent}
+  .compare .col h5{margin:0 0 8px; font-size:13px; color:var(--ink-3)}
+  .compare .col.after h5{color:var(--accent)}
+  .compare ul{padding-left:16px; font-size:14px}
+  .compare .big{font-size:20px; font-weight:800; color:var(--navy); letter-spacing:-.02em}
+
+  /* 기술 스택 */
+  .stack{padding:8px 30px}
+  .stack-row{display:grid; grid-template-columns:170px 1fr; gap:8px 24px; padding:16px 0; border-bottom:1px solid var(--line)}
+  .stack-row:last-child{border-bottom:none}
+  .stack-row dt{font-weight:800; font-size:14.5px; color:var(--navy)}
+  .stack-row dd{margin:0; color:var(--ink-2); font-size:14.5px}
+  .chips{display:flex; flex-wrap:wrap; gap:6px}
+  .chips span{background:var(--chip); border-radius:8px; padding:4px 10px; font-size:13.5px; font-weight:600; color:var(--ink-2)}
+
+  /* 학력·자격증 */
+  .edu{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .edu .card{padding:22px 26px}
+  .edu h3{margin:0; font-size:17px}
+  .edu p{margin:4px 0 0; color:var(--ink-3); font-size:14px; font-weight:600}
+
+  footer{margin:48px 0 40px; padding-top:22px; border-top:1px solid var(--line);
+    display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; color:var(--ink-3); font-size:14px}
+  footer .who{font-weight:700; color:var(--ink-2)}
+  footer a{font-weight:700; padding:6px 0; display:inline-flex; align-items:center; min-height:36px}
+
+  @media (max-width:680px){
+    .wrap{padding:0 14px}
+    .brand{display:none}
+    .topbar .wrap{flex-wrap:nowrap; min-height:48px; padding-top:2px; padding-bottom:2px}
+    .topbar nav{flex-wrap:nowrap; width:100%; margin-left:0; justify-content:space-between; gap:0}
+    .topbar nav a{padding:6px 4px; font-size:13px; min-height:36px; white-space:nowrap}
+    section{scroll-margin-top:60px}
+    .hero{padding:30px 22px 26px; margin-top:18px}
+    .hero h1{font-size:32px}
+    .hero .role{font-size:16px}
+    .stats{grid-template-columns:1fr 1fr; gap:18px 12px}
+    .stat{min-width:0; padding-right:0}
+    .stat b{font-size:clamp(16px,5vw,20px); white-space:nowrap; letter-spacing:-.03em}
+    .skills-core,.compare,.edu{grid-template-columns:1fr}
+    .job,.case{padding:22px 20px}
+    .job.minor{padding:18px 20px}
+    .job-head .period{margin-left:0; width:100%}
+    .stack{padding:4px 20px}
+    .stack-row{grid-template-columns:1fr; gap:6px}
+    h2.sec{font-size:21px; margin-top:36px}
+  }
+  @media print{
+    :root{--bg:#fff; --surface:#fff; --ink:#17212e; --ink-2:#33445c; --ink-3:#5a6b84;
+      --line:#d5dde7; --navy:#16324f; --accent:#1b5fae; --chip:#eef2f7; --result-bg:#f0f5fb; --accent-soft:#e8f0f9; --shadow:none}
+    .topbar{display:none}
+    .hero{margin-top:0}
+    .card{break-inside:avoid}
+    section{scroll-margin-top:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">박찬규<span>백엔드 개발자</span></div>
+    <nav aria-label="섹션 메뉴">
+      <a href="#about">소개</a>
+      <a href="#career">경력</a>
+      <a href="#cases">대표 사례</a>
+      <a href="#stack">기술 스택</a>
+      <a href="#education">학력·자격증</a>
+      <a class="mail" href="mailto:parkcg321@gmail.com">이메일</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 소개 -->
+  <section id="about" class="card hero">
+    <h1>박찬규</h1>
+    <p class="role">백엔드 개발자 <span class="years">· 경력 10년 7개월</span></p>
+    <p class="intro">
+      운영 중인 플랫폼을 인수해 안정화하고, 고객사마다 다른 요구를 공통 구조 안에서 풀어 온
+      <strong>백엔드 중심 풀스택 개발자</strong>입니다.
+      <strong>13개 주요 언론사</strong>의 멀티테넌트 CMS 백오피스와 서비스 API를 구축·운영해 왔고,
+      통계·정산 데이터의 정합성 검증과 장애 원인 추적을 중요하게 봅니다.
+      새 기술을 도입할 때는 운영 중인 서비스에 미치는 영향을 먼저 검증하고,
+      검증된 기준을 문서와 공통 코드로 남기는 방식으로 일합니다.
+    </p>
+    <div class="meta">
+      <a href="mailto:parkcg321@gmail.com">parkcg321@gmail.com</a>
+      <span>인천 거주</span>
+      <span>서울·인천 정규직 선호</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10년 7개월</b><small>총 경력</small></div>
+      <div class="stat"><b>13개 언론사</b><small>멀티테넌트 CMS·서비스 API</small></div>
+      <div class="stat"><b>1시간 → 10~15분</b><small>뉴스레터 발송 소요 시간</small></div>
+      <div class="stat"><b>Java 21 · Boot 3</b><small>플랫폼 현대화 주도</small></div>
+    </div>
+  </section>
+
+  <!-- 핵심 역량 -->
+  <section aria-labelledby="core-h">
+    <h2 class="sec" id="core-h">핵심 역량</h2>
+    <p class="sec-sub">여러 고객사가 함께 쓰는 플랫폼을 멈추지 않고 안정화·고도화하는 데 강점이 있습니다.</p>
+    <div class="skills-core">
+      <div class="card core">
+        <h3>플랫폼 인수·안정화</h3>
+        <p>멀티테넌트 CMS·서비스 API 운영, 공통 구조와 고객사별 차이를 나눠 영향 범위를 좁히는 설계</p>
+      </div>
+      <div class="card core">
+        <h3>데이터 정합성·성능</h3>
+        <p>통계 적재 배치와 정합성 검증, 실행계획 분석·복합 인덱스 재설계, 대량 발송 구조 재설계</p>
+      </div>
+      <div class="card core">
+        <h3>결제·정산 연동</h3>
+        <p>구독·결제 페이지 구축, KG이니시스 정기결제·가상계좌 연동, 본인인증·ERP 연동</p>
+      </div>
+      <div class="card core">
+        <h3>현대화·보안 표준화</h3>
+        <p>Java 21·Spring Boot 3 전환 주도, 보안 취약점 전수 점검과 AES-256-CBC 가이드 등 운영 기준 수립</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 경력 -->
+  <section id="career" aria-labelledby="career-h">
+    <h2 class="sec" id="career-h">경력</h2>
+    <p class="sec-sub">총 10년 7개월 · 최근 회사부터 정리했습니다.</p>
+
+    <article class="card job">
+      <div class="job-head">
+        <h3>서울시스템 (SSC)</h3>
+        <span class="period">2023.01 ~ 재직 중 (약 4년)</span>
+      </div>
+      <p class="title">기술연구소 전임연구원 · 백엔드 중심 풀스택</p>
+
+      <h4>멀티테넌트 CMS · 서비스 API</h4>
+      <ul>
+        <li>내일신문, 디지털타임즈, 문화일보, 헤럴드경제, 서울경제, 미주한국일보, 울산매일, 경인일보, 아시아투데이 등 <strong>13개 주요 언론사</strong> 백오피스 및 서비스 API 구축·고도화</li>
+        <li>실행계획 분석과 복합 인덱스 재설계, 통계 조회 쿼리 최적화 및 트랜잭션·워커 분리로 DB 부하 완화</li>
+        <li>Elasticsearch·Solr 검색 조회 연동 및 조회 결과 기반 통계 데이터 DB 적재 배치 구축</li>
+      </ul>
+
+      <h4>발송 · 구독 서비스</h4>
+      <ul>
+        <li>순차 소량 발송 구조를 <strong>500건 단위 분할·멀티스레드 병렬 처리</strong>로 재설계해 뉴스레터 발송 시간을 <strong>1시간에서 10~15분</strong>으로 단축 (처리 속도 약 4~6배 향상)</li>
+        <li>1회 2~3만 건 규모 대량 푸시 발송 안정화 — FCM Legacy → HTTP v1 마이그레이션, 초기화 스레드 중복 및 토픽 발송 동기화(CountDownLatch) 이슈 해결</li>
+        <li>서울경제 구독·결제 페이지 구축(본인인증·효성 결제창·회원/주소 갱신·ERP 연동) 및 KG이니시스 정기결제·가상계좌 연동, 입금대기 3일 경과 자동 취소 스케줄러 구현</li>
+      </ul>
+
+      <h4>플랫폼 현대화 · 보안 · 운영</h4>
+      <ul>
+        <li>Java 11 → 21, Spring Boot 2 → 3 마이그레이션 (javax → jakarta, Spring Security 6, Springdoc OpenAPI 3, ModelMapper LAZY 프록시 이슈 해결)</li>
+        <li>다수 언론사 서비스 API의 보안 취약점을 전수 점검하고 파라미터 바인딩 등 방어 기준을 표준화, AES-256-CBC 가이드(CipherUtil V1/V2 분리) 및 SpotBugs·OWASP Dependency-Check 기반 점검 체계 정립</li>
+        <li>로컬·스테이지 검증 후 운영 배포(Jenkins) 프로세스 기반 릴리즈 운영 및 스케줄러 로그 조회·작업 실패 메일 알림 체계 구축</li>
+      </ul>
+    </article>
+
+    <article class="card job">
+      <div class="job-head">
+        <h3>에이엠아이시스템즈</h3>
+        <span class="period">2018.12 ~ 2022.12 (4년 1개월)</span>
+      </div>
+      <p class="title">솔루션사업부 선임연구원 · 풀스택 개발자</p>
+      <ul style="margin-top:12px">
+        <li>PHP·Laravel 기반 언론사 기사 작성 CMS 프론트엔드·백엔드 개발·유지보수 및 웹 에디터 커스터마이징</li>
+        <li>온라인·지면 출고 프로세스 고객사별 맞춤 개발 및 미디어 서버·외부 제작 시스템 연동 API 데몬 개발</li>
+        <li>CMS 고도화 — 기사 작성창 개선, 사진·동영상 관리(YouTube v3 API·쇼츠·카카오 미리보기), 워터마크·사진 멀티 다운로드, 플랫폼별 동영상 그룹 관리 및 비밀번호 정책 고도화</li>
+        <li>운영 배포·장애 대응 및 신규 언론사 시스템 전환·전면 이행 지원</li>
+      </ul>
+    </article>
+
+    <article class="card job minor">
+      <div class="job-head">
+        <h3>리앤플러스</h3>
+        <span class="period">2018.09 ~ 2018.12 (4개월)</span>
+      </div>
+      <p class="title">개발팀 사원 · 풀스택 개발자</p>
+      <p class="summary">PHP 기반 펀딩 서비스의 프론트엔드·백엔드 개발과 서비스 안정화를 맡아 결제 모듈, 환불 프로세스 및 이자율 정산 로직을 구현했습니다.</p>
+    </article>
+
+    <article class="card job">
+      <div class="job-head">
+        <h3>아이네크</h3>
+        <span class="period">2016.01 ~ 2018.04 (2년 4개월)</span>
+      </div>
+      <p class="title">SE 사원 · 시스템 엔지니어</p>
+      <ul style="margin-top:12px">
+        <li>Linux/Windows 기반 사내 메일·네임·개발·테스트·고객관리 서버 인프라 운영</li>
+        <li>신규 솔루션 서버 환경 구축 및 <strong>40여 개 기관</strong> 웹 시스템의 서버·DB 유지보수</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- 대표 사례 -->
+  <section id="cases" aria-labelledby="cases-h">
+    <h2 class="sec" id="cases-h">대표 사례</h2>
+    <p class="sec-sub">경력 연대기가 아니라, 세 가지 사례의 문제와 판단 과정을 정리했습니다.</p>
+
+    <article class="card case">
+      <p class="no">사례 1</p>
+      <h3>13개 언론사가 함께 쓰는 플랫폼, 공통과 차이를 나누다</h3>
+      <p class="tags">멀티테넌트 CMS · 서비스 API · 서울시스템 기술연구소</p>
+
+      <h4>문제</h4>
+      <p>13개 언론사의 백오피스와 서비스 API를 함께 구축·운영하는 구조에서, 고객사마다 기사·회원·노출 정책과 운영 방식이 달랐습니다. 요구를 그대로 개별 구현하면 같은 기능이 언론사 수만큼 갈라지고, 수정과 장애 대응 범위가 빠르게 늘어납니다.</p>
+
+      <h4>판단</h4>
+      <ul>
+        <li><strong>공통 기능은 플랫폼으로 묶었습니다.</strong> 반복되는 업무 흐름과 API 계약을 공통화해 한 번의 개선이 전체 고객사에 적용되도록 했습니다.</li>
+        <li><strong>차이는 코드 복제가 아니라 분리 지점으로 다뤘습니다.</strong> 고객사별 정책은 설정과 확장 지점으로 나눠, 특정 언론사의 요구가 다른 언론사의 운영에 영향을 주지 않게 했습니다.</li>
+        <li><strong>검색과 통계도 운영 흐름에 연결했습니다.</strong> Elasticsearch·Solr 검색 조회 연동과 조회 결과 기반 통계 적재 배치를 구축해, 서비스 조회와 운영 통계가 같은 데이터 흐름 안에서 검증될 수 있게 했습니다.</li>
+        <li><strong>병목은 근거부터 확인했습니다.</strong> 실행계획 분석과 복합 인덱스 재설계, 통계 조회 쿼리 최적화, 트랜잭션·워커 분리로 데이터베이스 부하를 완화했습니다.</li>
+      </ul>
+
+      <div class="result">
+        <h4>결과</h4>
+        <p>고객사별 요구를 수용하면서도 플랫폼의 중심을 하나로 유지할 수 있었습니다. 신규 요구나 장애가 생겼을 때 영향 범위를 공통 영역과 개별 영역으로 나눠 판단할 수 있어, 운영 중인 시스템을 인수해 안정화하고 점진적으로 고도화하는 방식에 익숙해졌습니다.</p>
+      </div>
+    </article>
+
+    <article class="card case">
+      <p class="no">사례 2</p>
+      <h3>발송 구조를 다시 설계해 병목을 없애다</h3>
+      <p class="tags">뉴스레터 발송 재설계 · 모바일 대량 푸시 안정화 · FCM HTTP v1</p>
+
+      <h4>문제</h4>
+      <p>뉴스레터 발송은 순차 소량 발송 구조라 전체 발송에 약 1시간이 걸렸습니다. 한 묶음이 끝나야 다음 묶음이 시작되는 방식에서는 대상이 늘수록 대기 시간이 그대로 누적되고, 운영자는 발송 완료 시점을 예측하기 어려웠습니다. 모바일 푸시는 1회 2~3만 건 규모로, 외부 발송 서비스의 방식 전환과 동시성 문제가 함께 얽혀 있었습니다.</p>
+
+      <h4>판단</h4>
+      <ul>
+        <li><strong>처리 단위를 먼저 정했습니다.</strong> 전체 대상을 500건 단위로 나눠, 병렬 처리의 단위와 실패 시 다시 확인할 범위를 명확히 했습니다.</li>
+        <li><strong>순차 대기를 병렬 처리로 바꿨습니다.</strong> 멀티스레드로 분할된 묶음을 동시에 처리해 구조에서 오는 대기 시간을 제거했습니다.</li>
+        <li><strong>푸시는 전환과 동시성을 함께 해결했습니다.</strong> FCM Legacy에서 HTTP v1으로 마이그레이션하면서 초기화 스레드 중복과 토픽 발송 동기화 이슈를 해결했고, 동기화에는 CountDownLatch를 적용해 발송 흐름의 완료 조건을 분명히 했습니다.</li>
+      </ul>
+      <p style="margin-top:12px">속도를 높이는 것만큼 중요한 것은 운영자가 상태를 설명할 수 있는 구조였습니다. 그래서 단순히 스레드 수만 늘리는 방식이 아니라, 분할 단위와 동기화 조건을 먼저 설계하는 쪽을 택했습니다.</p>
+
+      <div class="compare">
+        <div class="col">
+          <h5>이전</h5>
+          <ul>
+            <li>뉴스레터 순차 소량 발송</li>
+            <li class="big">약 1시간 소요</li>
+            <li>대기 시간이 누적되는 구조</li>
+            <li>모바일 푸시 FCM Legacy, 초기화·동기화 이슈</li>
+          </ul>
+        </div>
+        <div class="col after">
+          <h5>이후</h5>
+          <ul>
+            <li>500건 단위 분할·멀티스레드 병렬 처리</li>
+            <li class="big">10~15분 소요</li>
+            <li>처리 속도 약 4~6배 향상</li>
+            <li>FCM HTTP v1 전환, 1회 2~3만 건 규모 안정화</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="result">
+        <h4>결과</h4>
+        <p>뉴스레터 발송 소요 시간이 1시간에서 10~15분으로 줄었고, 처리 속도는 약 4~6배 향상됐습니다. 대량 푸시도 외부 서비스 전환 과정에서 생긴 동시성 문제를 해결해 1회 2~3만 건 규모를 안정적으로 처리할 수 있게 됐습니다.</p>
+      </div>
+    </article>
+
+    <article class="card case">
+      <p class="no">사례 3</p>
+      <h3>현대화와 보안을 개인 작업이 아닌 운영 기준으로 만들다</h3>
+      <p class="tags">Java 21 · Spring Boot 3 · 보안 표준화 · 배포와 장애 알림</p>
+
+      <h4>문제</h4>
+      <p>여러 고객사가 함께 쓰는 플랫폼에서는 오래된 런타임과 제각각인 보안 처리 방식이 그대로 운영 위험이 됩니다. 버전이 뒤처지면 보안 패치와 라이브러리 선택이 제한되고, 암호화나 입력 검증 방식이 서비스마다 다르면 점검할 때마다 같은 질문을 처음부터 다시 확인해야 합니다.</p>
+
+      <h4>판단</h4>
+      <ul>
+        <li><strong>플랫폼 현대화를 주도했습니다.</strong> Java 11에서 21, Spring Boot 2에서 3으로 마이그레이션하며 javax → jakarta 전환, Spring Security 6, Springdoc OpenAPI 3까지 함께 정리했고, 전환 과정에서 드러난 ModelMapper LAZY 프록시 이슈를 해결했습니다.</li>
+        <li><strong>보안은 전수 점검 후 기준으로 남겼습니다.</strong> 다수 언론사 서비스 API의 보안 취약점을 전수 점검하고 파라미터 바인딩 등 방어 기준을 표준화했으며, AES-256-CBC 표준 가이드(CipherUtil V1/V2 분리)를 수립했습니다.</li>
+        <li><strong>점검을 반복 가능한 체계로 만들었습니다.</strong> SpotBugs·OWASP Dependency-Check 기반 정적 분석·의존성 점검 체계를 정립했습니다.</li>
+        <li><strong>배포와 알림까지 운영에 연결했습니다.</strong> 로컬·스테이지 검증 후 Jenkins로 배포하는 릴리즈 운영과 스케줄러 로그 조회·작업 실패 메일 알림 체계를 함께 구축했습니다. 문제가 생겼을 때 누가 먼저 알아차리고 어디를 확인해야 하는지까지가 플랫폼 운영의 일부라고 판단했습니다.</li>
+      </ul>
+
+      <div class="result">
+        <h4>결과</h4>
+        <p>플랫폼은 최신 런타임과 프레임워크 위에서 운영될 수 있게 됐고, 보안은 개별 수정이 아니라 전수 점검과 가이드, 자동 점검 도구로 반복 확인하는 체계가 됐습니다. 배포와 실패 알림까지 연결해 변경 이후의 운영 위험도 줄였습니다.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 기술 스택 -->
+  <section id="stack" aria-labelledby="stack-h">
+    <h2 class="sec" id="stack-h">기술 스택</h2>
+    <p class="sec-sub">실무에서 직접 사용해 온 기술만 적었습니다.</p>
+    <dl class="card stack">
+      <div class="stack-row">
+        <dt>Backend</dt>
+        <dd><div class="chips">
+          <span>Java (JDK 11~21)</span><span>Spring Boot (2.x~3.x)</span><span>Spring Security</span>
+          <span>Spring Data JPA</span><span>QueryDSL</span><span>JdbcClient</span><span>MyBatis</span>
+          <span>Maven (Multi-Module)</span><span>ShedLock</span><span>PHP</span><span>Laravel</span>
+        </div></dd>
+      </div>
+      <div class="stack-row">
+        <dt>Database · Search</dt>
+        <dd><div class="chips">
+          <span>MySQL 8.x</span><span>MariaDB</span><span>MS SQL Server</span><span>Oracle</span>
+          <span>Elasticsearch</span><span>Solr</span>
+        </div></dd>
+      </div>
+      <div class="stack-row">
+        <dt>Frontend</dt>
+        <dd><div class="chips">
+          <span>JavaScript</span><span>jQuery</span><span>Thymeleaf</span>
+        </div></dd>
+      </div>
+      <div class="stack-row">
+        <dt>운영 · 보안</dt>
+        <dd>Git, GitLab CI, Jenkins 기반 릴리즈 운영, AWS S3·SES, Naver Cloud SENS, Firebase FCM,
+          스케줄러 모니터링·실패 알림, SpotBugs, OWASP Dependency-Check, AES-256-CBC 표준화</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- 학력·자격증 -->
+  <section id="education" aria-labelledby="edu-h">
+    <h2 class="sec no-sub" id="edu-h">학력 · 자격증</h2>
+    <div class="edu">
+      <div class="card">
+        <h3>선문대학교 컴퓨터공학과 졸업</h3>
+        <p>2010.03 ~ 2016.02</p>
+      </div>
+      <div class="card">
+        <h3>정보처리기사</h3>
+        <p>2015.05 취득</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="who">박찬규 · 백엔드 개발자</span>
+    <a href="mailto:parkcg321@gmail.com">parkcg321@gmail.com</a>
+    <span>인천 거주 · 서울·인천 정규직 선호</span>
+  </footer>
+
+</main>
+</body>
+</html>
